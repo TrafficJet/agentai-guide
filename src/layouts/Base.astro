@@ -58,7 +58,19 @@ const GA_ID = 'G-41YPQ25ZH6';
   <main class="max-w-5xl mx-auto px-6 py-10">
     <slot />
   </main>
-  <footer class="border-t border-gray-200 px-6 py-8 mt-16 text-sm text-gray-500">
+
+  <!-- Our own app: RealtyCopilot -->
+  <aside aria-label="RealtyCopilot" class="bg-gray-900 text-white px-6 py-10 mt-16">
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between gap-6 text-center md:text-left">
+      <div>
+        <p class="text-xs uppercase tracking-wide font-semibold text-gray-300 mb-2">Our free app for agents</p>
+        <p class="text-2xl font-bold leading-tight mb-2">The AI tool that finishes the listing: snap, speak, share.</p>
+        <p class="text-gray-200 max-w-2xl">Snap the rooms on your phone, say a few words about the place, and RealtyCopilot builds the listing page with a link to send to clients. Your first 3 listings are free.</p>
+      </div>
+      <a href="https://realtycopilot.app/app/?utm_source=agentai-guide&utm_medium=band&utm_campaign=footer" target="_blank" rel="noopener" class="inline-block shrink-0 bg-white text-gray-900 font-bold px-6 py-3 rounded-xl hover:bg-gray-100 transition-colors">Make a listing page — free →</a>
+    </div>
+  </aside>
+  <footer class="border-t border-gray-200 px-6 py-8 text-sm text-gray-500">
     <div class="max-w-5xl mx-auto flex flex-wrap justify-between gap-4">
       <span>&copy; {new Date().getFullYear()} AgentAI Guide. Independent resource &mdash; not affiliated with any AI company.</span>
       <ul class="flex flex-wrap gap-4">
